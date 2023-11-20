@@ -16,4 +16,16 @@ The "x4" means we need 4 of that part and the "2/4" means that we have 2 out of 
 - [x] Wheel-frame-right
 - [ ] Wheel-frame-addon x2 1/2
 
+# Designing the motor covers
+
+As we said in the welcoming, some of the parts are re-designed by us to make them fit with our components.
+
+Some of these parts are the motor covers which were designed to fit servo motors g90 using FreeCAD.
+
+We started by modifying the original covers fusing them with a box able to fit the servos and making sure that it still aligns with the other parts.
+
+These are the resulting parts:
+
+--foto--
+
 
