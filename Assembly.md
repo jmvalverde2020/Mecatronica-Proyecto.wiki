@@ -35,8 +35,10 @@ We started by modifying the original covers fusing them with a box able to fit t
 We then realised that the rotor of the servo was too short so we designed an extender, for that reason, we needed to extend the arms of the cable part to have enough space.
 
 These are the resulting parts:
+
 ![Motor-cover-cable](https://github.com/jmvalverde2020/Mecatronica-Proyecto/assets/90764430/5c50061f-90b6-411e-90b9-6ed0e2cf7f46)
-![Motor-cover-aux(https://github.com/jmvalverde2020/Mecatronica-Proyecto/assets/90764430/7f935fd6-cd0c-4af4-8017-fd5cdeb4e73b)
+
+![Motor-cover-aux](https://github.com/jmvalverde2020/Mecatronica-Proyecto/assets/90764430/7f935fd6-cd0c-4af4-8017-fd5cdeb4e73b)
 
 
 ### Designing motor extender
@@ -44,6 +46,7 @@ These are the resulting parts:
 Because we wanted Will-E to be as small as possible, and because the servo motors are so much wider than the original-used motors, we had to design an extender to transport the movement to the gear that moves all the wheel.
 
 This is how it looked:
+
 ![Motor-extender](https://github.com/jmvalverde2020/Mecatronica-Proyecto/assets/90764430/41b05436-bcc9-4bc8-ae66-bbcf2132df0b)
 
 
