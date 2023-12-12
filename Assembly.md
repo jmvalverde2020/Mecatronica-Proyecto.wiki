@@ -72,7 +72,7 @@ We only had to enlarge the screws holes in the bottom part.
 ### Parts to print
  
 - [x] body-back
-- [x] body-bottom
+- [ ] body-bottom
 - [x] body-front
 - [x] body-front-pins-x2
 - [x] body-front
