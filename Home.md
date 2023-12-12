@@ -13,7 +13,7 @@ Also, every piece is scaled to 46.67% in order to make WALL-E as small as possib
 
 We divided this project in different phases and versions to help us through due to the compexity:
 1. Unanimated movement (Simple):
-    - [x] Print legs and body.
+    - [x] Print wheels and body.
     - [ ] Add motors and movement.
     - [ ] Print static eyes and arms.
 2. Bump & Go:
