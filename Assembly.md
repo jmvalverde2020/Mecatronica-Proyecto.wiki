@@ -1,8 +1,13 @@
-# Parts to print
+# Assembly
+In this section we will explain the aditional changes and problems we found following the [chillibasket's blog](https://wired.chillibasket.com/3d-printed-wall-e/) and reescalating it to almost half of size.
 
-Most of the printed parts needed to be sanded to make them fit with each other, due to the limited resolution of the 3D-printer.
+Mainly we found problems with the size of some pieces that were too small to print and manipulate for our size and the change on the motor model which made us redesign from almos scratch a few pieces.
+
+Also note that most of the printed parts might need to be sanded to make them fit with each other, due to the limited resolution of the 3D-printer.
 
 ## Wheels
+### Parts to print
+
 These are the parts we need to print for both wheels.
 
 The "x4" means we need 4 of that part and the "2/4" means that we have 2 out of 4 printed.
@@ -24,15 +29,15 @@ The "x4" means we need 4 of that part and the "2/4" means that we have 2 out of 
 - [x] Motor-cover-cable-right
 - [x] Motor-extender x2
 
-### Designing the motor covers
+### Redesigning the motor covers
 
-As we said in the welcoming, some of the parts are re-designed by us to make them fit with our components.
+As we said in the welcoming, some of the parts were redesigned by us to make them fit with our components.
 
-Some of these parts are the motor covers which were designed to fit servo motors g90 using FreeCAD.
+Some of these parts are the motor covers which were designed to fit servo motors Sg90 using FreeCAD.
 
-We started by modifying the original covers fusing them with a box able to fit the servos and making sure that it still aligns with the other parts.
+We started by modifying the original covers merging them with a box able to fit the servos and making sure that it still aligns with the other parts.
 
-We then realised that the rotor of the servo was too short so we designed an extender, for that reason, we needed to extend the arms of the cable part to have enough space.
+Then, we realised that the rotor of the servo was too short so we had to design an extender, for that reason, we needed to extend the arms of the cable part to have enough space.
 
 These are the resulting parts:
 
@@ -52,10 +57,25 @@ This is how it looked:
 
 ### Printing the tread
 
-Again, the small size was an issue. With the impossibly tiny pins and plates, we couldn't make the tread. After many tries, the solution we founded was to print the tread with the plates and pins already fitted using flexible PLA. 
+Again, the small size was an issue. With the impossibly tiny pins and plates, we couldn't make the tread. So, after many tries, the solution was to again redisign a piece now merging all the plates and pins like a strap, so we only had to connect the first and the last one.
+For this piece we also decided to go with a flexible PLA so it was more malleable and also had more grip.
 
 The result was surprisingly good.
 
- 
 
+## Body
+
+For the body we only have 6 parts (each face of the body because it's like a cube) and they were big enough so we didn't found problems with rescaling.
+We only had to enlarge the screws holes in the bottom part.
+
+### Parts to print
+ 
+- [x] body-back
+- [x] body-bottom
+- [x] body-front
+- [x] body-front-pins-x2
+- [x] body-front
+- [x] body-left
+- [x] body-right
+- [x] body-top
 
