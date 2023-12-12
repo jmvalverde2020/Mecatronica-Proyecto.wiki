@@ -7,6 +7,7 @@ Also note that most of the printed parts might need to be sanded to make them fi
 
 ## Wheels
 ### Parts to print
+![Wheel-parts](https://github.com/jmvalverde2020/Mecatronica-Proyecto/assets/90764430/2ee6b370-cea3-4354-b2ff-de74f1c7e45a)
 
 These are the parts we need to print for both wheels.
 
