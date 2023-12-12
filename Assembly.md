@@ -1,7 +1,7 @@
 # Assembly
-In this section we will explain the aditional changes and problems we found following the [chillibasket's blog](https://wired.chillibasket.com/3d-printed-wall-e/) and reescalating it to almost half of size.
+In this section we will explain the aditional changes and problems we found following the [chillibasket's blog](https://wired.chillibasket.com/3d-printed-wall-e/) and reescalating it to less than half of the original size.
 
-Mainly we found problems with the size of some pieces that were too small to print and manipulate for our size and the change on the motor model which made us redesign from almos scratch a few pieces.
+Mainly we found problems with the size of some pieces that were too small to print and manipulate and the change of the motor model which made us redesign from almost scratch a few pieces.
 
 Also note that most of the printed parts might need to be sanded to make them fit with each other, due to the limited resolution of the 3D-printer.
 
@@ -48,7 +48,7 @@ These are the resulting parts:
 
 ### Designing motor extender
 
-Because we wanted Will-E to be as small as possible, and because the servo motors are so much wider than the original-used motors, we had to design an extender to transport the movement to the gear that moves all the wheel.
+Because we wanted Wall-E to be as small as possible, and because the servo motors are so much wider than the original-used motors, we had to design an extender to transport the movement to the gear that moves all the wheel.
 
 This is how it looked:
 
@@ -57,7 +57,7 @@ This is how it looked:
 
 ### Printing the tread
 
-Again, the small size was an issue. With the impossibly tiny pins and plates, we couldn't make the tread. So, after many tries, the solution was to again redisign a piece now merging all the plates and pins like a strap, so we only had to connect the first and the last one.
+Again, the small size was an issue. With the impossibly tiny pins and plates, we couldn't make the tread. So, after many tries, the solution was to again redesign a piece now merging all the plates and pins like a strap, so we only had to connect the first and the last one.
 For this piece we also decided to go with a flexible PLA so it was more malleable and also had more grip.
 
 The result was surprisingly good.
@@ -77,5 +77,5 @@ We only had to enlarge the screws holes in the bottom part.
 - [x] body-front
 - [x] body-left
 - [x] body-right
-- [x] body-top
+- [ ] body-top
 
