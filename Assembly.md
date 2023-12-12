@@ -5,6 +5,9 @@ Mainly we found problems with the size of some pieces that were too small to pri
 
 Also note that most of the printed parts might need to be sanded to make them fit with each other, due to the limited resolution of the 3D-printer.
 
+## Motors
+In our case, for the wheels we chose the servomotor model SG90, but usually that model only rotates 180º, so in order to use it as a 360º motor we had to open it and modify it in the inside to make it turn 360º. [Here](https://www.youtube.com/watch?v=4Z-j6bUJTQ8) is the link to a video we used as a guide.
+
 ## Wheels
 ### Parts to print
 ![Wheel-parts](https://github.com/jmvalverde2020/Mecatronica-Proyecto/assets/90764430/2ee6b370-cea3-4354-b2ff-de74f1c7e45a)
